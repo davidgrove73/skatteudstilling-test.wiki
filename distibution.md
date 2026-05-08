@@ -1,2 +1,2 @@
 test
-[updates.xml](https://github.com/user-attachments/files/27405353/updates.xml)
+[content_v2.zip](https://github.com/user-attachments/files/27511860/content_v2.zip)
